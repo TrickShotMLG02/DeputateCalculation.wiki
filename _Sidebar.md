@@ -3,7 +3,7 @@
     <ul>
       <li>
         <details open>
-            <summary>Grails Basics</summary>
+            <summary>[[Home]]</summary>
             <br>
             Well, you asked for it!
         </details>
