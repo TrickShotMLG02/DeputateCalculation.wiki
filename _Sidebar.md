@@ -5,20 +5,17 @@
       <li>
         <details open>
           <summary>Grails Basics</summary>
+          ↳ [[Installation|Grails-Installation]]
           <br>
-          [[Installation|Grails-Installation]]
+          ↳ [[Ein Projekt Erstellen|Grails-Projekt-Erstellen]]
           <br>
-          [[Ein Projekt Erstellen|Grails-Projekt-Erstellen]]
-          <br>
-          [[Einführung In Grails|Erste-Schritte-mit-Grails]]
+          ↳ [[Einführung In Grails|Erste-Schritte-mit-Grails]]
         </details>
       </li>
-      <br>
       <li>
         <details open>
           <summary>Project Related</summary>
-          <br>
-          [[Coming Soon|Coming-Soon]]
+          ↳ [[Coming Soon|Coming-Soon]]
         </details>
       </li>
     </ul>
