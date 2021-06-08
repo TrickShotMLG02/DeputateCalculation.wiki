@@ -1,9 +1,9 @@
 <ul>
-  <li>Home
+  <li>[[Home]]
     <ul>
       <li>
         <details open>
-            <summary>[[Home]]</summary>
+            <summary>Grails Basics</summary>
             <br>
             Well, you asked for it!
         </details>
@@ -12,4 +12,3 @@
     </ul>
 </li>
 </ul>
-
