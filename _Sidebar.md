@@ -14,7 +14,6 @@
         </details>
       </li>
       <br>
-      <br>
       <li>Sub-page two</li>
     </ul>
 </li>
