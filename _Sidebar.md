@@ -14,7 +14,13 @@
         </details>
       </li>
       <br>
-      <li>Sub-page two</li>
+      <li>
+        <details open>
+          <summary>Project Related</summary>
+          <br>
+          [[Coming Soon|Coming-Soon]]
+        </details>
+      </li>
     </ul>
 </li>
 </ul>
