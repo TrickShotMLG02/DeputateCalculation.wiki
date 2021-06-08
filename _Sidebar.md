@@ -1,5 +1,5 @@
 <ul>
-  <li>[[Home]]
+  <li>[DeputateCalculation Wiki - Home](Home)
     <ul>
       <li>
         <details open>
