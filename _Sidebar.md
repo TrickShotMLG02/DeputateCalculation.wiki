@@ -17,6 +17,7 @@
       <li>
         <details open>
           <summary>Project Related</summary>
+           ↳ [[Persistente Datenbank|Persistente-Datenbank]]
            ↳ [[Coming Soon|Coming-Soon]]
         </details>
       </li>
