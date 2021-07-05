@@ -5,7 +5,8 @@
 #### Grails Basics
 > * [[Grails - Installation|Grails-Installation]]
 > * [[Grails - Projekt Erstellen|Grails-Projekt-Erstellen]]
-> * [Grails - Erste Schritte](https://github.com/TrickShotMLG02/DeputateCalculation/wiki/Erste-Schritte-mit-Grails)
+> * Erste Schritte mit Grails
+>   * [[Bootstrap|Bootstrap]]
 
 <br>
 <br>
