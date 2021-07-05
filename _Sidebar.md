@@ -10,7 +10,6 @@
            ↳ [[Ein Projekt Erstellen|Grails-Projekt-Erstellen]]
           <br>
            ↳ [[Erste Schritte mit Grails|Erste-Schritte-mit-Grails]]
-
           <details open>
           <summary>Erste Schritte mit Grails</summary>
            ↳ [[Installation|Grails-Installation]]
@@ -19,7 +18,6 @@
           <br>
            ↳ [[Erste Schritte mit Grails|Erste-Schritte-mit-Grails]]
         </details>
-
         </details>
       </li>
       <li>
