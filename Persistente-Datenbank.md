@@ -47,7 +47,7 @@ grails
 ### Starten 
 Aufgerufen wird die Console im Browser mit 
 
-````url \\localhost:8080\h2-console````
+````url: http://localhost:8080/h2-console````
 
 ### Anmelden
 Die Anmeldedaten und die URL sind in der Datei ````Application.yml```` definiert.
