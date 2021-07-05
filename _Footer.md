@@ -1,0 +1,1 @@
+The wiki was updated with the release of the Tag [v0.1.3-PrototypeForRating](https://github.com/TrickShotMLG02/DeputateCalculation/tree/v0.1.3-PrototypeForRating)!
