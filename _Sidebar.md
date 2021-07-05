@@ -8,15 +8,9 @@
            ↳ [[Installation|Grails-Installation]]
           <br>
            ↳ [[Ein Projekt Erstellen|Grails-Projekt-Erstellen]]
-          <br>
-           ↳ [[Erste Schritte mit Grails|Erste-Schritte-mit-Grails]]
           <details open>
           <summary>Erste Schritte mit Grails</summary>
-           ↳ [[Installation|Grails-Installation]]
-          <br>
-           ↳ [[Ein Projekt Erstellen|Grails-Projekt-Erstellen]]
-          <br>
-           ↳ [[Erste Schritte mit Grails|Erste-Schritte-mit-Grails]]
+           ↳ [[Bootstrap|Bootstrap]]
         </details>
         </details>
       </li>
