@@ -9,7 +9,7 @@
           <br>
            ↳ [[Ein Projekt Erstellen|Grails-Projekt-Erstellen]]
           <br>
-           ↳ [[Einführung In Grails|Erste-Schritte-mit-Grails]]
+           ↳ [[Erste Schritte mit Grails|Erste-Schritte-mit-Grails]]
         </details>
       </li>
       <li>
