@@ -1,7 +1,7 @@
 # Daten speichern
 Um Daten fest in der Datenbank zu speichern, muss die Datenbank in der ````Development-Umgebung```` angepasst werden. Dazu wird der Eintrag ````dbCreate: create```` und die ````url: ...```` in der Datei ````application.yml```` angepasst. Unsere Datenbank heisst nun ````devDB````.
 
-## Erstellen der Datenbank
+## Erstellen der persistenten Datenbank
 ````groovy
 environments:
     development:
