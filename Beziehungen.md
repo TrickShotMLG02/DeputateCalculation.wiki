@@ -46,7 +46,7 @@ class Kind {
 ```
 class Mutter {
 
-    static hasMany = [kind: Kind]
+    static hasMany = [kinder: Kind]
 
     ...
 }
@@ -56,10 +56,26 @@ class Mutter {
 
 # n:m-Beziehung
 
-Um eine m:n-Beziehung realisieren zu können benötigt man `` und ``.
+Um eine m:n-Beziehung realisieren zu können benötigt man `hasMany`.
 
 Auch hier soll das unten stehende Beispiel zur Veranschaulichung dienen:
 
 ```
 Ein Kunde kann mehrere Produkte bestellen, und ein Produkt kann von mehreren Kunden bestellt worden sein.
+```
+```
+class Kunde {
+
+    static hasMany = [produkte: Produkt]
+
+    ...
+}
+```
+```
+class Produkt {
+
+    static hasMany = [kunden: Kunde]
+
+    ...
+}
 ```
