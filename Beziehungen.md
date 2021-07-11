@@ -22,6 +22,8 @@ class Student{
     ...
 }
 ```
+Der Aufbau von den Beziehungen ist immer gleich. Zuerst kommt das Schlüsselwort `static`. Daraufhin folgt die eigentliche Beziehung (belongsTo/hasMany/hasOne) und in den eckigen Klammern steht zuerst der Name des "Attributs" und hinter dem Doppelpunkt der Name der Domainclass.
+
 
 
 # 1:n-Beziehung
@@ -49,8 +51,6 @@ class Mutter{
     ...
 }
 ```
-
-Der Aufbau von den Beziehungen ist immer gleich. Zuerst kommt das Schlüsselwort `static`. Daraufhin folgt die eigentliche Beziehung (belongsTo/hasMany/hasOne) und in den eckigen Klammern steht zuerst der Name des "Attributs" und hinter dem Doppelpunkt der Name der Domainclass.
 
 
 
