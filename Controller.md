@@ -22,13 +22,11 @@ class DepartmentController {
 
     static allowedMethods = [save: "POST", update: "PUT", delete: "DELETE"]
 
-    @Secured(['ROLE_DEPARTMENT_HEAD', 'ROLE_ADMIN'])
     def index(Integer max) {
         params.max = Math.min(max ?: 10, 100)
         respond departmentService.list(params), model:[departmentCount: departmentService.count()]
     }
 
-    @Secured(['ROLE_DEPARTMENT_HEAD', 'ROLE_ADMIN'])
     def show(Long id) {
         respond departmentService.get(id)
     }
