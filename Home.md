@@ -26,6 +26,3 @@
 > * [[Spring Security Core Plugin|Spring-Security-Core-Plugin]]
 > * [[Coming Soon|Coming-Soon]]
 
-<br>
-<br>
-<br>
