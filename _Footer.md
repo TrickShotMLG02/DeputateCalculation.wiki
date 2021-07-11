@@ -1,1 +1,2 @@
-The wiki was updated with the release of the Tag [v0.1.3-PrototypeForRating](https://github.com/TrickShotMLG02/DeputateCalculation/tree/v0.1.3-PrototypeForRating)!
+This wiki was created using Grails version `4.0.9` and Java `1.8.0_281`!<br>
+The wiki was last updated with the release of the Tag [v0.1.3-PrototypeForRating](https://github.com/TrickShotMLG02/DeputateCalculation/tree/v0.1.3-PrototypeForRating)!
