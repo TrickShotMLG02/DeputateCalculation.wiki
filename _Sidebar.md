@@ -29,6 +29,8 @@
           <summary>Project Related</summary>
            ↳ [[Persistente Datenbank|Persistente-Datenbank]]
           <br>
+           ↳ [[H2-Console|H2-Console]]
+          <br>
            ↳ [[Spring Security Core Plugin|Spring-Security-Core-Plugin]]
           <br>
            ↳ [[Coming Soon|Coming-Soon]]
