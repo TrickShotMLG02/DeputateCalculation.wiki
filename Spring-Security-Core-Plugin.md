@@ -10,3 +10,10 @@ dependencies {
     ...
 }
 ```
+
+## Einrichtung
+Um die Domainklassen `User` und `Role` hinzuzufügen, über welche man sich später anmeldet, muss man `s2-quickstart` benutzen. Hier muss man nur noch `PACKAGE-NAME` durch den Namen des eigenen Packages ersetzen.
+```
+s2-quickstart PACKAGE-NAME User Role
+```
+Nach dem erfolgreichen Ausführen wurden die Domainklassen `User, Role` sowie deren Zuordnungstabelle `UserRole` erstellt.
