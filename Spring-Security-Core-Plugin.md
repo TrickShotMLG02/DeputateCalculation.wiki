@@ -158,7 +158,7 @@ durch
     </div>
 ```
 
-Nun wird mit dem Befehl `create-controller YourPackageName.Register -force` der Controller für den Registriervorgang erstellt.
+Nun wird mit dem Befehl `create-controller YourPackageName.Register` der Controller für den Registriervorgang erstellt.
 Dieser wird dann wieder durch den folgenden Code ersetzt:
 ```
 import grails.validation.ValidationException
@@ -273,7 +273,7 @@ Auch hier muss man den unten stehenden Code hinzufügen
 </body>
 </html>
 ```
-Um nun bei den Controllern die Berechtigungen für die einzelnen Gruppen anzupassen, muss man diese Controller mit dem Befehl `generate-all YourPackageName.ControllerName` erstellen.
+Um nun bei den Controllern die Berechtigungen für die einzelnen Gruppen anzupassen, muss man diese Controller mit dem Befehl `generate-all YourPackageName.ControllerName -force` erstellen.
 Nun kann man die Berechtigungen mit Hilfe der `@Secured()` Annotation vergeben. Diese kann über einzelne Methoden sowie über die gesamte Klasse geschrieben werden.
 Ein Beispiel dafür ist der RegisterController. Möchte man die Registrierung eines neuen Accounts nur für eine Bestimmte Rolle Freigeben, so kann man dies wie folgt erledigen
 ```
