@@ -5,8 +5,12 @@
 #### Grails Basics
 > * [[Grails - Installation|Grails-Installation]]
 > * [[Grails - Projekt Erstellen|Grails-Projekt-Erstellen]]
-> * Erste Schritte mit Grails
->   * [[Bootstrap|Bootstrap]]
+
+<br>
+<br>
+
+#### Erste Schritte mit Grails
+> * [[Bootstrap|Bootstrap]]
 
 <br>
 <br>
