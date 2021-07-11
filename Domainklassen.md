@@ -27,3 +27,5 @@ class TabellenName{
 
 }
 ```
+
+In den Constraints legt man fest, welche Anforderungen die Werte für die einzelnen Attribute erfüllen müssen. Dazu fügt man den Namen des Attributes zusammen mit den einzelnen Anforderungen ein. Im obigen Beispiel darf das Attribut `name` nicht leer sein und es darf nicht bereits in den Datensätzen der Tabelle vorkommen. Dies ist zum Beispiel für einen Benutzernamen sinnvoll. Es gibt aber auch noch viele andere Anforderungen wie zum Beispiel `size: a..b`, wodurch man festlegen kann, dass die Länge des Wertes zwischen `a` und `b` liegen muss. Man kann aber auch überprüfen, ob der Wert eine Email-Adresse ist. Dies macht man mit `email: true`.
