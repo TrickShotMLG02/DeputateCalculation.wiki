@@ -105,3 +105,10 @@ class CustomUserDetailsService implements GrailsUserDetailsService {
     }
 }
 ```
+Damit man den neu erstellten Service benutzen kann, muss dieser noch in der Datei `grails-app/conf/spring/resources.groovy` hinzugefügt werden.
+```
+beans = {
+    ...
+    userDetailsService(CustomUserDetailsService)
+}
+```
