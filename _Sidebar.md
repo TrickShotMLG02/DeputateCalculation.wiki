@@ -8,8 +8,10 @@
            ↳ [[Installation|Grails-Installation]]
           <br>
            ↳ [[Ein Projekt Erstellen|Grails-Projekt-Erstellen]]
-          <br>
-          <br>
+        </details>
+      </li>
+      <br>
+      <li>
           <details open>
           <summary>Erste Schritte mit Grails</summary>
            ↳ [[Domainklassen|Domainklassen]]
@@ -22,8 +24,8 @@
            <br>
            ↳ [[Beziehungen|Beziehungen]]
         </details>
-        </details>
       </li>
+      <br>
       <li>
         <details open>
           <summary>Project Related</summary>
