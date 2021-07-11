@@ -36,7 +36,7 @@
           <br>
            ↳ [[Spring Security Core Plugin|Spring-Security-Core-Plugin]]
           <br>
-           ↳ [[Coming Soon|Coming-Soon]]
+           ↳ [[Fazit|Fazit]]
         </details>
       </li>
     </ul>
