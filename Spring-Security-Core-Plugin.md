@@ -112,3 +112,17 @@ beans = {
     userDetailsService(CustomUserDetailsService)
 }
 ```
+
+Damit man in der NavBar einen Reiter Account hat, unter dem man sich anmelden bzw. abmelden kann muss man die Datei `grails-app/views/layout/main.gsp` verändern. Dafür sucht man die folgende Stelle im Code
+```
+<nav class="navbar navbar-expand-lg navbar-dark navbar-static-top" role="navigation">
+    
+    ...
+
+    <div class="collapse navbar-collapse" aria-expanded="false" style="height: 0.8px;" id="navbarContent">
+        
+    ...
+
+    </div>
+</nav>
+```
