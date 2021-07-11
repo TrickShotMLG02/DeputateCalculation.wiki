@@ -158,7 +158,7 @@ durch
     </div>
 ```
 
-Nun wird mit dem Befehl `create-controller YourPackageName.Register` der Controller für den Registriervorgang erstellt.
+Nun wird mit dem Befehl `create-controller YourPackageName.Register -force` der Controller für den Registriervorgang erstellt.
 Dieser wird dann wieder durch den folgenden Code ersetzt:
 ```
 import grails.validation.ValidationException
