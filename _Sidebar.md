@@ -2,6 +2,7 @@
   <li>[[DeputateCalculation Wiki|Home]]
     <ul>
     <br>
+    <br>
       <li>
         <details open>
           <summary>Grails Basics</summary>
