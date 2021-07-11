@@ -274,7 +274,7 @@ Auch hier muss man den unten stehenden Code hinzufügen
 </html>
 ```
 Um nun bei den Controllern die Berechtigungen für die einzelnen Gruppen anzupassen, muss man diese Controller mit dem Befehl `generate-all YourPackageName.ControllerName` erstellen.
-Nun kann man die Berechtigungen mit Hilfe der `@Secured()` Anotation vergeben. Diese kann über einzelne Methoden sowie über die gesamte Klasse geschrieben werden.
+Nun kann man die Berechtigungen mit Hilfe der `@Secured()` Annotation vergeben. Diese kann über einzelne Methoden sowie über die gesamte Klasse geschrieben werden.
 Ein Beispiel dafür ist der RegisterController. Möchte man die Registrierung eines neuen Accounts nur für eine Bestimmte Rolle Freigeben, so kann man dies wie folgt erledigen
 ```
 
@@ -282,5 +282,13 @@ Ein Beispiel dafür ist der RegisterController. Möchte man die Registrierung ei
 class RegisterController {
 
     ...
+}
+```
+Man kann auch mehrere Rollen festlegen, indem man `@Secured(['ROLE_USER', 'ROLE_ADMIN', '...'])` benutzt.
+Möchte man nur einzelne Methoden für bestimmte Rollen freigeben, so setzt man diese Annotation direkt über die Methode
+```
+@Secured(['ROLE_USER', 'ROLE_ADMIN'])
+    def show(Long id) {
+        ...
 }
 ```
