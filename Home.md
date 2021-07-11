@@ -2,6 +2,8 @@
 
 ### Table of Contents:
 
+<br>
+
 #### Grails Basics
 > * [[Grails - Installation|Grails-Installation]]
 > * [[Grails - Projekt Erstellen|Grails-Projekt-Erstellen]]
