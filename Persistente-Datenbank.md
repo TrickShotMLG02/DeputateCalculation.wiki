@@ -17,7 +17,3 @@ environments:
 ## Einfügen von Daten
 Die Webapp kann nun mit ````grails run-app```` gestartet werden.
 Die Daten die nun eingetragen werden, bleiben in der Datenbank gespeichert.
-
-## Umstellen der DB auf update
-Damit die DB beim nächsten Start nicht neu erstellt wird, wird der Eintrag ````dbCreate: update```` erneut angepasst.
-Die bestehende DB wird nun upgedatet. Falls die DB anpasst werden muss, müssen diese Schritte von Beginn an wiederholt werden.
