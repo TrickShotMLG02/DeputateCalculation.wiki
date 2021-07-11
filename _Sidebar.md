@@ -11,6 +11,8 @@
           <details open>
           <summary>Erste Schritte mit Grails</summary>
            ↳ [[Bootstrap|Bootstrap]]
+           <br>
+           ↳ [[toString()|toString()]]
         </details>
         </details>
       </li>
