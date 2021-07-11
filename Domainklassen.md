@@ -1,5 +1,6 @@
 # Domainklassen
-Eine Domainklasse repräsentiert das Kernmodell der Grails-Anwendung und wird in Datenbanktabellen wiedergespiegelt. Die Tabellen heissen gleich, wie die Domainklassen und enthalten die selben Attribute. Es gibt jedoch bestimmte Attributnamen wie zum Beispiel `name`, die man nicht benutzen sollte/darf, da es zu Problemen führen kann!
+Eine Domainklasse repräsentiert das Kernmodell der Grails-Anwendung und wird in Datenbanktabellen wiedergespiegelt. Die Tabellen heissen gleich, wie die Domainklassen und enthalten die selben Attribute.<br>
+Es gibt jedoch bestimmte Attributnamen wie zum Beispiel `name`, die man nicht benutzen sollte/darf, da es zu Problemen führen kann!
 
 Eine Domainklasse sieht wie folgt aus
 ```
