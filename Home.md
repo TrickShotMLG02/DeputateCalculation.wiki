@@ -9,7 +9,6 @@
 > * [[Grails - Projekt Erstellen|Grails-Projekt-Erstellen]]
 
 <br>
-<br>
 
 #### Erste Schritte mit Grails
 > * [[Bootstrap|Bootstrap]]
@@ -19,7 +18,6 @@
 > * [[Bootstrap|Bootstrap]]
 > * [[Beziehungen|Beziehungen]]
 
-<br>
 <br>
 
 #### Project Related
