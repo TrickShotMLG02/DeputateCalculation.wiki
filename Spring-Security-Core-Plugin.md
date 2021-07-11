@@ -126,3 +126,34 @@ Damit man in der NavBar einen Reiter Account hat, unter dem man sich anmelden bz
     </div>
 </nav>
 ```
+und ersetzt den Teil
+```
+    <div class="collapse navbar-collapse" aria-expanded="false" style="height: 0.8px;" id="navbarContent">
+        
+    ...
+
+    </div>
+```
+durch
+```
+    <div class="collapse navbar-collapse" aria-expanded="false" style="height: 0.8px;" id="navbarContent">
+        <ul class="nav navbar-nav ml-auto">
+            <g:pageProperty name="page.nav"/>
+            <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" id="navbardropAccount" data-toggle="dropdown">
+                    Account
+                </a>
+                <div class="dropdown-menu navbar-dark">
+                    <sec:ifLoggedIn>
+                        <a><sec:loggedInUserInfo field='prename'/> <sec:loggedInUserInfo field='surname'/></a>
+                        <a href="/logoff">Logout</a>
+                    </sec:ifLoggedIn>
+
+                    <sec:ifNotLoggedIn>
+                        <g:link controller='login' action='auth'>Login</g:link>
+                    </sec:ifNotLoggedIn>
+                </div>
+            </li>
+        </ul>
+    </div>
+```
