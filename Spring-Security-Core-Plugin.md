@@ -157,3 +157,130 @@ durch
         </ul>
     </div>
 ```
+
+Nun wird mit dem Befehl `create-controller YourPackageName.Register` der Controller für den Registriervorgang erstellt.
+Dieser wird dann wieder durch den folgenden Code ersetzt:
+```
+import grails.validation.ValidationException
+import grails.gorm.transactions.Transactional
+import grails.plugin.springsecurity.annotation.Secured
+
+@Transactional
+class RegisterController {
+
+    static allowedMethods = [register: "POST"]
+
+    def index() { }
+
+    def register() {
+        if(!params.password.equals(params.repassword)) {
+            flash.message = "Password and Re-Password not match"
+            redirect action: "index"
+            return
+        } else {
+            try {
+                def user = User.findByUsername(params.username)?: new User(username: params.username, password: params.password, prename: params.prename, surname: params.surname).save()
+                def role = Role.get(params.role.id)
+                if(user && role) {
+                    UserRole.create user, role
+
+                    UserRole.withSession {
+                        it.flush()
+                        it.clear()
+                    }
+
+                    flash.message = "You have registered successfully. Please login."
+                    redirect controller: "login", action: "auth"
+                } else {
+                    flash.message = "Register failed"
+                    render view: "index"
+                    return
+                }
+            } catch (ValidationException e) {
+                flash.message = "Register Failed"
+                redirect action: "index"
+                return
+            }
+        }
+    }
+}
+```
+Nun muss noch die dazugehörige Webseite erstellen, damit man sich auch registrieren kann. Dafür wird die Datei `grails-app/views/register/` erstellt.
+Auch hier muss man den unten stehenden Code hinzufügen
+```
+<%@ page contentType="text/html;charset=UTF-8" %>
+<html>
+<head>
+    <meta name="layout" content="${gspLayout ?: 'main'}"/>
+    <title>Register</title>
+</head>
+
+<body>
+<div class="row">
+    <div class="col-sm-9 col-md-7 col-lg-5 mx-auto">
+        <div class="card card-signin my-5">
+            <div class="card-body">
+                <h5 class="card-title text-center">Register Here</h5>
+                <g:if test='${flash.message}'>
+                    <div class="alert alert-danger" role="alert">${flash.message}</div>
+                </g:if>
+                <form class="form-signin" action="register" method="POST" id="loginForm" autocomplete="off">
+                    <div class="form-group">
+                        <label for="role">Role</label>
+                        <g:select class="form-control" name="role.id"
+                                  from="${deputatecalculation.Role.list()}"
+                                  optionKey="id" />
+                    </div>
+
+                    <div class="form-group">
+                        <label for="username">Username</label>
+                        <input type="text" placeholder="Your username" class="form-control" name="username" id="username" autocapitalize="none"/>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" placeholder="Your password" class="form-control" name="password" id="password"/>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Re-Enter Password</label>
+                        <input type="password" placeholder="Re-enter password" class="form-control" name="repassword" id="repassword"/>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="username">Prename</label>
+                        <input type="text" placeholder="Your prename" class="form-control" name="prename" id="prename" autocapitalize="none"/>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="username">Surname</label>
+                        <input type="text" placeholder="Your surname" class="form-control" name="surname" id="surname" autocapitalize="none"/>
+                    </div>
+
+                    <button id="submit" class="btn btn-lg btn-primary btn-block text-uppercase" type="submit">Register</button>
+                    <hr class="my-4">
+                    <p>Already have an account? <g:link controller="login" action="auth">Login</g:link></p>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+<script type="text/javascript">
+    document.addEventListener("DOMContentLoaded", function(event) {
+        document.forms['loginForm'].elements['username'].focus();
+    });
+</script>
+</body>
+</html>
+```
+Um nun bei den Controllern die Berechtigungen für die einzelnen Gruppen anzupassen, muss man diese Controller mit dem Befehl `generate-all YourPackageName.ControllerName` erstellen.
+Nun kann man die Berechtigungen mit Hilfe der `@Secured()` Anotation vergeben. Diese kann über einzelne Methoden sowie über die gesamte Klasse geschrieben werden.
+Ein Beispiel dafür ist der RegisterController. Möchte man die Registrierung eines neuen Accounts nur für eine Bestimmte Rolle Freigeben, so kann man dies wie folgt erledigen
+```
+
+@Secured('ROLE_ADMIN')      //Nur Benutzern mit der Rolle "ROLE_ADMIN" das Registrieren eines Accounts erlauben
+class RegisterController {
+
+    ...
+}
+```
