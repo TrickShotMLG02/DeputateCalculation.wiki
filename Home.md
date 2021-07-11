@@ -1,5 +1,7 @@
 # Welcome to the DeputateCalculation wiki!
 
+Dieses Wiki wurde mit Hilfe der Grails-Version `4.0.9` und Java `1.8.0_281` erstellt.
+
 ### Table of Contents:
 
 <br>
