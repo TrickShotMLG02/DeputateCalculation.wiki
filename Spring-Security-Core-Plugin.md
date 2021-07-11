@@ -1,2 +1,2 @@
 # Spring Security Core Plugin
-xxx
+Das Spring Security Plugin vereinfacht die Integration von Spring Security in Grails-Anwendungen. Das Plugin bietet sinnvolle Voreinstellungen mit vielen Konfigurationsmöglichkeiten zur Anpassung. Nahezu alles ist im Plugin und in Spring Security selbst, das ausgiebig von Schnittstellen Gebrauch macht, konfigurierbar oder austauschbar. [Mehr dazu](https://grails-plugins.github.io/grails-spring-security-core/latest/)
