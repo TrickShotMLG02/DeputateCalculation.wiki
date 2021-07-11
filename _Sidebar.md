@@ -23,6 +23,8 @@
           <summary>Project Related</summary>
            ↳ [[Persistente Datenbank|Persistente-Datenbank]]
           <br>
+           ↳ [[Spring Security Core Plugin|Spring-Security-Core-Plugin]]
+          <br>
            ↳ [[Coming Soon|Coming-Soon]]
         </details>
       </li>
