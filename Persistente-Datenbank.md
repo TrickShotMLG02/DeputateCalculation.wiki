@@ -22,6 +22,9 @@ Die Daten die nun eingetragen werden, bleiben in der Datenbank gespeichert.
 Damit die DB beim nächsten Start nicht neu erstellt wird, wird der Eintrag ````dbCreate: update```` erneut angepasst.
 Die bestehende DB wird nun upgedatet. Falls die DB anpasst werden muss, müssen diese Schritte von Beginn an wiederholt werden.
 
+
+
+
 ## Zugriff auf die DB mit der H2-Console
 Innerhalb Grails gibt es für H2 Datenbanken die vorinstallierte H2-Console, um die DB zu prüfen, oder um Daten einzutragen.
 Damit die Console verwendet werden kann, müssen die Development Tools geladen sein. In der Datei ````build.gradle````  muss folgender Eintrag stehen.
