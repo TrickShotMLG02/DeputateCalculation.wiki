@@ -17,3 +17,29 @@ Um die Domainklassen `User` und `Role` hinzuzufügen, über welche man sich spä
 s2-quickstart PACKAGE-NAME User Role
 ```
 Nach dem erfolgreichen Ausführen wurden die Domainklassen `User, Role` sowie deren Zuordnungstabelle `UserRole` erstellt.
+Nun wird der folgende Code in die Domainklasse Role hinzugefügt
+```
+...
+
+String toString() {
+    authority
+}
+```
+
+Nun erweitern wir die User-Domainklasse mit zwei Attributen für den Vornamen und den Nachnamen. Dafür werden in der User-Domainklasse die folgenden Attribute hinzugefügt:
+
+```
+    String surname
+    String prename
+```
+**Wichtig hierbei ist, dass man kein Attribut mit der Bezeichnung `name` verwendet, da dies früher oder später zu grösseren Problemen führt.**
+
+Nun fügen wir noch die beiden Attribute von oben zu den constraints hinzu. Dafür muss man folgende zeilen einfügen:
+```
+static constraints = {
+
+    ...
+    surname nullable: false
+    prename nullable: false
+}
+```
