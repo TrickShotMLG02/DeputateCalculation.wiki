@@ -8,15 +8,17 @@
            ↳ [[Installation|Grails-Installation]]
           <br>
            ↳ [[Ein Projekt Erstellen|Grails-Projekt-Erstellen]]
+          <br>
+          <br>
           <details open>
           <summary>Erste Schritte mit Grails</summary>
            ↳ [[Domainklassen|Domainklassen]]
           <br>
            ↳ [[Controller|Controller]]
           <br>
-           ↳ [[Bootstrap|Bootstrap]]
-           <br>
            ↳ [[toString()|toString()]]
+          <br>
+           ↳ [[Bootstrap|Bootstrap]]
            <br>
            ↳ [[Beziehungen|Beziehungen]]
         </details>
