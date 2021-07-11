@@ -7,7 +7,7 @@ Das folgende Beispiel soll dies veranschaulichen:
 Einem Studenten ist genau ein Datensatz mit seinen Kontaktdaten zugeordnet. 
 ```
 ```
-class Kontaktdaten{
+class Kontaktdaten {
 
     static belongsTo = [student: Student]
 
@@ -15,7 +15,7 @@ class Kontaktdaten{
 }
 ```
 ```
-class Student{
+class Student {
 
     static hasOne = [kontaktdaten: Kontaktdaten]
 
@@ -44,7 +44,7 @@ class Kind {
 }
 ```
 ```
-class Mutter{
+class Mutter {
 
     static hasMany = [kind: Kind]
 
