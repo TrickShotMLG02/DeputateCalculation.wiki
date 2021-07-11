@@ -1,7 +1,8 @@
 # Controller
 
+Ein Controller ist für die Bearbeitung von Webanfragen zuständig. Ein Controller besteht in der Regel aus dem CRUD-Scaffolding. CRUD steht für **C**reate, **R**ead, **U**pdate, **D**elete. Dies sind die standartmässigen Funktionalitäten eines Controllers, sodass er Datensätze erstellen, lesen, verändern und löschen kann.
+
 ## Dynamic Scaffold
-Ein Controller ist für die Bearbeitung von Webanfragen zuständig. Ein Controller besteht in der Regel aus dem CRUD-Scaffolding. CRUD steht für **C**reate, **R**ead, **U**pdate, **D**elete. Dies sind die standartmässigen Funktionalitäten eines Controllers, sodass er Datensätze erstellen, lesen, verändern und löschen kann.<br>
 Bei Grails gibt es die Möglichkeit **Dynamic Scaffold** zu verwenden. Durch dessen Verwendung wird einem Controller zur Laufzeit das Grundgerüst für CRUD bereitgestellt, ohne dieses selbst schreiben zu müssen.<br>
 Der folgende Code ist ein Beispiel für diese Verwendung
 ```
